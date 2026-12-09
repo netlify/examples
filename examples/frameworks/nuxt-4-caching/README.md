@@ -2,7 +2,7 @@
 [This example site is accompanied by a guide in the Netlify developer hub]: https://developers.netlify.com/
 [Deploy to Netlify]: https://app.netlify.com/start/deploy?repository=https://github.com/netlify/examples/&create_from_path=examples/frameworks/nuxt-4-caching&utm_campaign=dx-examples
 
-![Netlify Examples](https://github.com/netlify/examples/assets/5865/4145aa2f-b915-404f-af02-deacee24f7bf)
+![Netlify Examples](https://raw.githubusercontent.com/netlify/examples/main/netlify-badge-examples.png)
 
 # Nuxt 4
 

@@ -2,7 +2,7 @@
 [This example site is accompanied by a guide in the Netlify developer hub]: https://developers.netlify.com/guides/how-to-use-sanity-cms-with-astro/
 [Deploy to Netlify]: https://app.netlify.com/start/deploy?repository=https://github.com/netlify/examples/&create_from_path=examples/frameworks/astro-with-sanity&utm_campaign=dx-examples
 
-![Netlify Examples](https://github.com/netlify/examples/assets/5865/4145aa2f-b915-404f-af02-deacee24f7bf)
+![Netlify Examples](https://raw.githubusercontent.com/netlify/examples/main/netlify-badge-examples.png)
 
 # Using Astro with Sanity on Netlify
 

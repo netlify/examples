@@ -1,4 +1,4 @@
-![Netlify examples](https://user-images.githubusercontent.com/5865/159468750-df1c2783-39b2-40da-9c0f-971f72a7ea3f.png)
+![Netlify examples](https://raw.githubusercontent.com/netlify/examples/main/netlify-badge-examples.png)
 
 # Rewrite with Netlify Edge Functions
 

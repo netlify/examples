@@ -1,4 +1,4 @@
-![Netlify Examples](https://github.com/netlify/examples/assets/5865/4145aa2f-b915-404f-af02-deacee24f7bf)
+![Netlify Examples](https://raw.githubusercontent.com/netlify/examples/main/netlify-badge-examples.png)
 
 # Turso example with Astro
 
